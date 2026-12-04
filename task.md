@@ -9,7 +9,7 @@ Execution of the `BRD_API_Generate` skill for **Module 09** based on [`story/mod
 - **User Stories**: `US-09000` – `US-09019`, all 20 base stories (each scenario 1 of the 50 rotating variations representing the full 1,000 story backlog)
 - **Module**: `09` — Communication, Parent Portal & App
 - **Target Microservice**: `communicationservice`
-- **Base Package**: `com.kvs.communication`
+- **Base Package**: `com.kvs.erp.communication`
 - **Allocated Server Port**: `8090`, context path `/communicationservice`, test port `18090`
 - **API Base Path**: `/api/v1/communication`
 - **Database**: shared PostgreSQL database `authservice`, tables created by Hibernate `ddl-auto: update`
@@ -72,12 +72,12 @@ Execution of the `BRD_API_Generate` skill for **Module 09** based on [`story/mod
   - `communicationservice/settings.gradle`
   - `communicationservice/src/main/resources/application.yml`
   - `communicationservice/src/test/resources/application.yml`
-  - 18 Entities & Enums in `com.kvs.communication.entity` and `com.kvs.communication.enums`
-  - 28 DTOs in `com.kvs.communication.dto`
-  - 18 Repositories in `com.kvs.communication.repo`
-  - 8 Services in `com.kvs.communication.service`
-  - 7 REST Controllers in `com.kvs.communication.controller`
-  - 4 Integration test suites in `src/test/java/com/kvs/communication/controller`
+  - 18 Entities & Enums in `com.kvs.erp.communication.entity` and `com.kvs.erp.communication.enums`
+  - 28 DTOs in `com.kvs.erp.communication.dto`
+  - 18 Repositories in `com.kvs.erp.communication.repo`
+  - 8 Services in `com.kvs.erp.communication.service`
+  - 7 REST Controllers in `com.kvs.erp.communication.controller`
+  - 4 Integration test suites in `src/test/java/com/kvs/erp/communication/controller`
   - Consolidated Postman collection in `postman/School_ERP_CommunicationService.postman_collection.json`
   - Confluence-ready API Wiki in `wiki/api-docs/School_ERP_Module_09_Communication_API_Documentation.md`
   - Re-runnable Seed SQL in `src/main/resources/db/seed/module09_communication_seed.sql`

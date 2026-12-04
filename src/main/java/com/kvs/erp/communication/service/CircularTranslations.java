@@ -11,7 +11,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 /**
- * A circular's translated versions (Phase 6 of docs/plans/i18n-plan.md). The author types them; they are stored on the
+ * A circular's translated versions (Phase 6 of docs/plans/15-i18n-plan.md). The author types them; they are stored on the
  * circular as JSON: {"hi": {"title": "...", "body": "..."}}. A recipient whose language has no version gets the main text.
  */
 @Slf4j

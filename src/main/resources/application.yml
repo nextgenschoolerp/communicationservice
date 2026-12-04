@@ -88,7 +88,7 @@ kvs:
       path-style: ${KVS_STORAGE_PATH_STYLE:false}
       encryption: ${KVS_STORAGE_ENCRYPTION:aws:kms}
       kms-key-id: ${KVS_STORAGE_KMS_KEY_ID:}
-  # Schema-per-school routing (database/tenant-split, school_webapp/docs/tenant-schema-split-plan.md).
+  # Schema-per-school routing (database/tenant-split, docs/plans/03-tenant-schema-split-plan.md).
   # Leave off until the database has been split; when on, Hibernate ddl-auto is forced to none.
   tenancy:
     enabled: ${KVS_TENANCY_ENABLED:true}

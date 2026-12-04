@@ -30,7 +30,7 @@ import java.util.*;
  *   <li>With the circular, one background job ({@value #JOB_TYPE}, ms-messaging) per batch of up to 100 queued rows is saved
  *       in the same transaction, so the sending survives a restart. The job sends its rows; WhatsApp that fails or is not
  *       set up is sent again by SMS (fallback_triggered). When the messaging service cannot be reached the rows stay QUEUED
- *       and the job is tried again later (messaging-queue-plan.md, Phase 1); on its last attempt they are FAILED.</li>
+ *       and the job is tried again later (16-messaging-queue-plan.md, Phase 1); on its last attempt they are FAILED.</li>
  * </ol>
  */
 @Service
@@ -118,7 +118,7 @@ public class BroadcastDeliveryService implements JobHandler {
     public void queue(CommunicationBroadcast b, String bearer) {
         if (bearer == null) throw new BadRequestException("Sign in again to send this circular");
         // Checked now by authservice, with the sender's token: the rows are sent later with the service's own identity,
-        // because the sender's token may have expired by then (messaging-queue-plan.md, Phase 0)
+        // because the sender's token may have expired by then (16-messaging-queue-plan.md, Phase 0)
         boolean allowed;
         try {
             allowed = clients.maySendCirculars(bearer, b.getTenantId());

@@ -4,7 +4,7 @@ plugins {
     id 'io.spring.dependency-management' version '1.1.4'
 }
 
-group = 'com.kvs.communication'
+group = 'com.kvs.erp'
 version = '0.0.1-SNAPSHOT'
 description = 'Communication, Parent Portal & App - School ERP Module 09'
 

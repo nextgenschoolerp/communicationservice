@@ -1,7 +1,7 @@
 # School ERP - Module 09: Stakeholder Communication, WhatsApp/SMS Gateway & Parent App - API Documentation
 
 {info}
-Service `communicationservice` · package `com.kvs.communication` · port `8090` (test `18090`) · base URL `http://localhost:8090/communicationservice/api/v1/communication`.
+Service `communicationservice` · package `com.kvs.erp.communication` · port `8090` (test `18090`) · base URL `http://localhost:8090/communicationservice/api/v1/communication`.
 Shared PostgreSQL database `authservice`; handles WhatsApp/SMS broadcast dispatching, 30-minute absence alerts, parent mobile application integration, multi-child profile switching, teacher-parent confidential messaging, digital student gate passes with QR verification, visitor appointment scheduling, digital school calendars, and parent grievance ticketing with SLA tracking.
 {info}
 
